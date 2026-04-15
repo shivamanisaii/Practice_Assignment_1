@@ -1,0 +1,15 @@
+1.What is Java? 
+Ans: Java is a popular programming language used to create applications for computers and mobile phones.
+
+2. What is a Class in Java? 
+Ans: A class is like a blueprint or a template used to create objects
+
+3. What is a variable? 
+Ans: A variable is a container that holds data (like numbers or words) while a program is running.
+
+4. What is oops in java ?
+Ans: A programming style that organizes software around "objects" (data and things) rather than just logic and functions.
+
+5. What is the Garbage Collector?
+Ans: An automatic tool in Java that finds and deletes unused objects to free up computer memory
+
